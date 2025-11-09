@@ -4,6 +4,10 @@ This repository showcases a demo implementation of a **Model Context Protocol (M
 
 It includes a streamable MCP server that generates a simple Python "Hello World" program and is ready for integration with LibreChat.
 
+<a href="https://glama.ai/mcp/servers/@Auxin-io/Demo-Secure-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Auxin-io/Demo-Secure-MCP/badge" alt="Hello World Server MCP server" />
+</a>
+
 ---
 
 ## 📦 Project Structure
@@ -62,4 +66,3 @@ LibreChat GitHub
 
 🧑‍💻 Contributing
 Pull requests are welcome! Feel free to fork the repo and submit improvements or new features.
-
