@@ -1,4 +1,5 @@
 # 🧠 Demo MCP Server with Smithery
+[![smithery badge](https://smithery.ai/badge/@Auxin-io/secure-java)](https://smithery.ai/server/@Auxin-io/secure-java)
 
 This repository showcases a demo implementation of a **Model Context Protocol (MCP)** server using **Smithery**, designed to help AI agents interact with tools securely and efficiently.
 
